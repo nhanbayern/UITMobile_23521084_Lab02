@@ -7,3 +7,5 @@ local.properties
 .gradle/
 .kotlin/
 .git
+*.mp3
+*.mwa
