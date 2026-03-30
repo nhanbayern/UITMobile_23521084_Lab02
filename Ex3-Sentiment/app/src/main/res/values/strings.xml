@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sentiment Analyzer</string>
+    <string name="title">Sentiment Analyzer</string>
+    <string name="hint">Enter a sentence...</string>
+    <string name="button_analyze">Analyze Sentiment</string>
+    <string name="label_sentiment">Sentiment</string>
+    <string name="provider_gemini">Sentiment with Gemini</string>
+    <string name="provider_phobert">Sentiment using PhoBERT</string>
+    <string name="error_empty">Please enter a sentence</string>
+    <string name="error_api">API Error</string>
+    <string name="loading">Analyzing...</string>
+</resources>

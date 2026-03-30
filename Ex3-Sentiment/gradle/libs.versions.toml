@@ -1,0 +1,50 @@
+[versions]
+
+agp = "9.1.0"
+kotlin = "2.3.10"
+
+coreKtx = "1.18.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+
+lifecycleVersion = "2.10.0"
+activityVersion = "1.13.0"
+
+retrofit = "3.0.0"
+okhttpLogging = "5.3.2"
+okio = "3.17.0"
+
+kotlinxSerializationJson = "1.10.0"
+retrofitKotlinxSerialization = "3.0.0"
+
+
+[libraries]
+
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleVersion" }
+
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleVersion" }
+
+androidx-activity = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityVersion" }
+
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+
+retrofit-kotlinx-serialization = { group = "com.squareup.retrofit2", name = "converter-kotlinx-serialization", version.ref = "retrofitKotlinxSerialization" }
+
+okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttpLogging" }
+
+okio = { group = "com.squareup.okio", name = "okio", version.ref = "okio" }
+
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+
+
+[plugins]
+
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+
+kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
