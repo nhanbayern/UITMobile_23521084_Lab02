@@ -3,3 +3,7 @@ local.properties
 *.txt
 *.pdf
 *.log
+.idea/
+.gradle/
+.kotlin/
+.git
